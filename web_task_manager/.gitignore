@@ -1,0 +1,29 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# IDE (PyCharm)
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+.DS_Store
+
+# Django
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# Временные файлы
+*.tmp
+*.temp
